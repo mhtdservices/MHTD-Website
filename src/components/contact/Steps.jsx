@@ -73,7 +73,7 @@ function Steps() {
             <h6 className="fw-bold mb-1 text-dark">{t('contact.urgentTitle')}</h6>
             <p className="text-muted small mb-2">{t('contact.urgentDesc')}</p>
             <a
-              href={`https://wa.me/212626425469?text=${encodeURIComponent(urgentMsg)}`}
+              href={`https://wa.me/212662205321?text=${encodeURIComponent(urgentMsg)}`}
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-success btn-sm px-3"

@@ -77,8 +77,8 @@ export default function WorkDetails() {
                       <div>
                         <strong className="text-dark">{t('contact.phoneLabel')}</strong>
                         <p className="text-muted small mb-0">
-                          <a href="tel:+212626425469" className="text-decoration-none text-muted" dir="ltr">
-                            +212 626425469
+                          <a href="tel:+212662205321" className="text-decoration-none text-muted" dir="ltr">
+                            +212 662205321
                           </a>
                         </p>
                       </div>

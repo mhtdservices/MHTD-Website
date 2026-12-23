@@ -12,7 +12,7 @@ import { FaWhatsapp, FaArrowLeft, FaArrowRight } from '../common/Icons';
 
 export default function Products() {
   const { t, i18n } = useTranslation();
-  const phoneNumber = '212626425469';
+  const phoneNumber = '212662205321';
   const isAr = i18n.language === 'ar';
 
   return (

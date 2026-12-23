@@ -116,7 +116,7 @@ export default function LegalNotice() {
                       <strong className="text-dark d-block mb-1">
                         {isAr ? "وسائل الاتصال الرسمية :" : "Contact officiel :"}
                       </strong>
-                      <span>Tél / WhatsApp : +212 626425469 | Email : mhtdservices@gmail.com</span>
+                      <span>Tél / WhatsApp : +212 662205321 | Email : mhtdservices@gmail.com</span>
                     </div>
                   </Col>
                   <Col md={12}>
@@ -183,7 +183,7 @@ export default function LegalNotice() {
                       <strong className="text-dark">{isAr ? "حقوقكم في الولوج والتعديل :" : "Droits d'accès et de rectification : "}</strong>
                       {isAr
                         ? "لكم الحق في ممارسة حق الولوج إلى معطياتكم وتصحيحها أو التعرض عليها. لممارسة هذا الحق، يكفي مراسلتنا عبر البريد الإلكتروني : mhtdservices@gmail.com أو الاتصال بنا هاتفياً."
-                        : "Vous bénéficiez d'un droit d'accès, de rectification et d'opposition pour motifs légitimes. Vous pouvez exercer ce droit à tout moment en nous écrivant à : mhtdservices@gmail.com ou par téléphone au +212 626425469."}
+                        : "Vous bénéficiez d'un droit d'accès, de rectification et d'opposition pour motifs légitimes. Vous pouvez exercer ce droit à tout moment en nous écrivant à : mhtdservices@gmail.com ou par téléphone au +212 662205321."}
                     </li>
                   </ul>
                 </div>

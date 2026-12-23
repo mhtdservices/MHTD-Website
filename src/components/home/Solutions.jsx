@@ -41,7 +41,7 @@ const solutionImages2x = {
 
 export default function Solutions() {
   const { t } = useTranslation();
-  const phoneNumber = "212626425469";
+  const phoneNumber = "212662205321";
   const items = t('solutions.items', { returnObjects: true }) || [];
 
   return (

@@ -5,7 +5,7 @@ import { FaPhoneAlt, FaWhatsapp, FaFileInvoiceDollar } from './common/Icons';
 export default function MobileBottomBar() {
   const { t, i18n } = useTranslation();
   const isAr = i18n.language === 'ar';
-  const phoneNumber = '212626425469';
+  const phoneNumber = '212662205321';
 
   const whatsappMessage = isAr
     ? 'السلام عليكم شركة MHTD، أود استشارة سريعة بخصوص مشروعي.'

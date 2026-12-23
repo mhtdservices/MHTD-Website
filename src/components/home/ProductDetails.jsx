@@ -24,7 +24,7 @@ export default function ProductDetails() {
   const { t, i18n } = useTranslation();
   const isAr = i18n.language === 'ar';
   const product = productsData.find((item) => String(item.id) === String(id));
-  const phoneNumber = '212626425469';
+  const phoneNumber = '212662205321';
 
   if (!product) {
     return (

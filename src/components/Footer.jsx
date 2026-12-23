@@ -51,7 +51,7 @@ export default function Footer() {
                 <FaFacebookF />
               </a>
               <a
-                href="https://wa.me/212626425469?text=Bonjour%20MHTD,%20je%20souhaite%20un%20renseignement."
+                href="https://wa.me/212662205321?text=Bonjour%20MHTD,%20je%20souhaite%20un%20renseignement."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="footer-social-btn"
@@ -60,7 +60,7 @@ export default function Footer() {
                 <FaWhatsapp />
               </a>
               <a
-                href="tel:+212626425469"
+                href="tel:+212662205321"
                 className="footer-social-btn"
                 aria-label="Appeler MHTD"
               >
@@ -154,8 +154,8 @@ export default function Footer() {
               </li>
               <li className="mb-3 d-flex align-items-center">
                 <FaPhoneAlt className="me-2 text-success" />
-                <a href="tel:+212626425469" className="text-decoration-none text-muted" dir="ltr">
-                  +212 626425469
+                <a href="tel:+212662205321" className="text-decoration-none text-muted" dir="ltr">
+                  +212 662205321
                 </a>
               </li>
               <li className="mb-3 d-flex align-items-center">

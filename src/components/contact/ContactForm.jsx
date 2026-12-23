@@ -150,7 +150,7 @@ ${currentFormData.message || "Aucune note complémentaire."}
               {!status.success && lastSubmittedData && (
                 <div className="mt-3">
                   <a
-                    href={`https://wa.me/212626425469?text=${encodeURIComponent(
+                    href={`https://wa.me/212662205321?text=${encodeURIComponent(
                       isAr
                         ? `طلب عرض سعر MHTD:\n- الاسم: ${lastSubmittedData.name}\n- الهاتف: ${lastSubmittedData.number}\n- البريد: ${lastSubmittedData.email}\n- الخدمة: ${lastSubmittedData.subject}\n- التفاصيل: ${lastSubmittedData.message || 'لا توجد'}`
                         : `Demande de Devis MHTD:\n- Nom: ${lastSubmittedData.name}\n- Tél: ${lastSubmittedData.number}\n- Email: ${lastSubmittedData.email}\n- Solution: ${lastSubmittedData.subject}\n- Message: ${lastSubmittedData.message || 'Aucun'}`

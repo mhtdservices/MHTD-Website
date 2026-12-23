@@ -258,7 +258,7 @@ function NavBar() {
 
             <div className="d-flex gap-2">
               <a
-                href="tel:+212626425469"
+                href="tel:+212662205321"
                 className="btn btn-outline-dark w-50 py-2 d-flex align-items-center justify-content-center gap-2 rounded-3"
                 style={{ fontSize: '0.85rem', fontWeight: '600' }}
               >
@@ -267,7 +267,7 @@ function NavBar() {
               </a>
 
               <a
-                href="https://wa.me/212626425469?text=Bonjour%20MHTD,%20je%20souhaite%20un%20renseignement."
+                href="https://wa.me/212662205321?text=Bonjour%20MHTD,%20je%20souhaite%20un%20renseignement."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-outline-success w-50 py-2 d-flex align-items-center justify-content-center gap-2 rounded-3"

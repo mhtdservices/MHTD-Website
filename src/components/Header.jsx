@@ -6,7 +6,7 @@ import '../App.css';
 export default function Header() {
   const { t, i18n } = useTranslation();
   const isAr = i18n.language === 'ar';
-  const phoneNumber = '212626425469';
+  const phoneNumber = '212662205321';
 
   const whatsappMsg = isAr
     ? "السلام عليكم شركة MHTD، أود الاستفسار عن خدماتكم أو طلب عرض أسعار."
@@ -18,9 +18,9 @@ export default function Header() {
       <div className="py-2 text-white small bg-gradient-topbar">
         <Container className="d-flex flex-wrap justify-content-between align-items-center">
           <div className="d-flex align-items-center gap-3">
-            <a href="tel:+212626425469" className="text-white text-decoration-none d-flex align-items-center gap-1" dir="ltr">
+            <a href="tel:+212662205321" className="text-white text-decoration-none d-flex align-items-center gap-1" dir="ltr">
               <FaPhoneAlt style={{ color: "#F39C12" }} />
-              <span>+212 626425469</span>
+              <span>+212 662205321</span>
             </a>
             <span className="text-white-50 d-none d-sm-inline">|</span>
             <a href="mailto:mhtdservices@gmail.com" className="text-white text-decoration-none d-none d-sm-flex align-items-center gap-1" dir="ltr">

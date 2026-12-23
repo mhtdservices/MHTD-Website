@@ -7,7 +7,7 @@ import ongrid from '../../images/ongrid.webp';
 
 function Slider() {
   const { t } = useTranslation();
-  const phoneNumber = '212626425469';
+  const phoneNumber = '212662205321';
 
   const slides = [
     {
